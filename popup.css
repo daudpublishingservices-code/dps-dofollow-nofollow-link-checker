@@ -17,14 +17,11 @@ header {
   color: #fff;
   padding: 12px 14px;
 }
-.logo {
-  background: #d4af37;
-  color: #050505;
-  font-weight: 800;
-  font-size: 15px;
-  padding: 6px 8px;
-  border-radius: 6px;
-  letter-spacing: 1px;
+.logo-img {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  flex-shrink: 0;
 }
 .head-text strong { display: block; font-size: 13px; color: #d4af37; }
 .head-text span { font-size: 11px; color: #bbb; }
