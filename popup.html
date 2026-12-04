@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>DPS DoFollow NoFollow Link Checker</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <div class="logo">DPS</div>
+    <div class="head-text">
+      <strong>DoFollow NoFollow Link Checker</strong>
+      <span>Free tool by D-Publishing Services</span>
+    </div>
+  </header>
+
+  <section class="power-row">
+    <span class="power-label">Extension</span>
+    <button id="power-toggle" class="power on">ON</button>
+    <span class="power-spacer"></span>
+    <button id="theme-toggle" class="btn ghost">Dark mode</button>
+  </section>
+
+  <div id="notice" class="notice hidden"></div>
+
+  <section class="stats">
+    <div class="stat"><b id="c-total">0</b><span>Total links</span></div>
+    <div class="stat green"><b id="c-dofollow">0</b><span>DoFollow</span></div>
+    <div class="stat red"><b id="c-nofollow">0</b><span>NoFollow</span></div>
+    <div class="stat purple"><b id="c-sponsored">0</b><span>Sponsored</span></div>
+    <div class="stat"><b id="c-nonsponsored">0</b><span>Non-Sponsored</span></div>
+    <div class="stat blue"><b id="c-ugc">0</b><span>UGC</span></div>
+    <div class="stat"><b id="c-external">0</b><span>External</span></div>
+  </section>
+
+  <section class="controls">
+    <label class="toggle">
+      <input type="checkbox" id="highlight-toggle" checked>
+      <span>Highlight links on page</span>
+    </label>
+    <button id="rescan" class="btn ghost">Rescan</button>
+    <button id="export" class="btn gold">Export CSV</button>
+  </section>
+
+  <section class="legend">
+    <span><i class="dot green"></i>DoFollow</span>
+    <span><i class="dot red"></i>NoFollow</span>
+    <span><i class="dot purple"></i>Sponsored</span>
+    <span><i class="dot blue"></i>UGC</span>
+  </section>
+
+  <section class="scope-row">
+    <span>Scan:</span>
+    <button data-scope="article" class="chip scope-chip active">Article only</button>
+    <button data-scope="full" class="chip scope-chip">Full page</button>
+  </section>
+
+  <section class="filters">
+    <button data-filter="all" class="chip active">All</button>
+    <button data-filter="dofollow" class="chip">DoFollow</button>
+    <button data-filter="nofollow" class="chip">NoFollow</button>
+    <button data-filter="sponsored" class="chip">Sponsored</button>
+    <button data-filter="nonsponsored" class="chip">Non-Sponsored</button>
+    <button data-filter="external" class="chip">External</button>
+    <button data-filter="internal" class="chip">Internal</button>
+  </section>
+
+  <ul id="link-list" class="link-list"></ul>
+  <p id="empty" class="empty hidden">No links found on this page.</p>
+
+  <footer>
+    <a href="https://dpublishingservices.com" target="_blank">dpublishingservices.com</a>
+    <span>·</span>
+    <a href="https://dpublishingservices.com" target="_blank">Get a Free Consultation</a>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>
