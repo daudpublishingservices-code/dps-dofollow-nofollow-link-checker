@@ -2,13 +2,13 @@
   <img src="icons/icon128.png" alt="DPS DoFollow NoFollow Link Checker" width="128" height="128">
 </p>
 
-# DPS DoFollow NoFollow Link Checker — v1.4.1
+# DPS DoFollow NoFollow Link Checker — v1.4.2
 
 Free Chrome extension by D-Publishing Services.
 
 ## Icon
 
-The icon is a chain link on a black square with a gold border: the green loop is a DoFollow link, the red loop is a NoFollow link. Each future extension gets its own relevant symbol instead of the DPS wordmark.
+The icon is a paperclip (the attachment symbol) on a white background, slightly tilted like the classic attachment icon: the top half is green for a DoFollow link, the bottom half is red for a NoFollow link. Each future extension gets its own relevant symbol instead of the DPS wordmark.
 
 ## What it does
 - Highlights every link on any page: green = DoFollow, red = NoFollow, purple = Sponsored, blue = UGC.
