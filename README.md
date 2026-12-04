@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="icons/icon128.png" alt="DPS DoFollow NoFollow Link Checker" width="128" height="128">
+</p>
+
 # DPS DoFollow NoFollow Link Checker — v1.4.0
 
 Free Chrome extension by D-Publishing Services.
